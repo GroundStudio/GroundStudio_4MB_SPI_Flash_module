@@ -2,9 +2,9 @@ GroundStudio Flash 32 module
 ====================================
 ![SPI Flash module REV0 1](https://github.com/GroundStudio/GroundStudio_4MB_SPI_Flash_module/assets/77836107/9b6038f4-997c-40e2-9849-8588bc669b94)
 
-Get it from [ardushop.ro](https://ardushop.ro/ro/home/1849-modul-memorie-flash-32bit-4mbyte.html)
+Get it from [ardushop.ro](https://ardushop.ro/en/groundstudio/514-modul-memorie-flash-32bit-4mbyte-6427854000361.html)
 
-Explore all the GroundStudio products at [GroundStudio.ro](https://groundstudio.ro/)
+Explore all the GroundStudio products at [ardushop.ro](https://ardushop.ro/en/37-groundstudio)
 
 Description
 -------------------
